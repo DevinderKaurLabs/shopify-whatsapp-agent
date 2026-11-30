@@ -1,0 +1,559 @@
+{
+  "products": [
+    {
+      "id": 1001,
+      "title": "Linen Wrap Dress",
+      "handle": "linen-wrap-dress",
+      "body_html": "<p>Light linen wrap dress for hot days, midi length.</p>",
+      "vendor": "Breeze",
+      "product_type": "Dresses",
+      "tags": [
+        "summer",
+        "women",
+        "linen"
+      ],
+      "variants": [
+        {
+          "id": 5010,
+          "title": "S",
+          "price": "249.00",
+          "compare_at_price": "329.00",
+          "available": true
+        },
+        {
+          "id": 5011,
+          "title": "M",
+          "price": "249.00",
+          "compare_at_price": "329.00",
+          "available": true
+        },
+        {
+          "id": 5012,
+          "title": "L",
+          "price": "249.00",
+          "compare_at_price": "329.00",
+          "available": false
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/linen-wrap-dress.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "title": "Black Satin Midi Dress",
+      "handle": "black-satin-midi-dress",
+      "body_html": "<p>Elegant satin midi dress for dinners and events.</p>",
+      "vendor": "Breeze",
+      "product_type": "Dresses",
+      "tags": [
+        "evening",
+        "women"
+      ],
+      "variants": [
+        {
+          "id": 5020,
+          "title": "S",
+          "price": "389.00",
+          "compare_at_price": null,
+          "available": true
+        },
+        {
+          "id": 5021,
+          "title": "M",
+          "price": "389.00",
+          "compare_at_price": null,
+          "available": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/black-satin-midi-dress.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "title": "Floral Maxi Dress",
+      "handle": "floral-maxi-dress",
+      "body_html": "<p>Flowing floral maxi dress, perfect for brunch.</p>",
+      "vendor": "Breeze",
+      "product_type": "Dresses",
+      "tags": [
+        "summer",
+        "women",
+        "floral"
+      ],
+      "variants": [
+        {
+          "id": 5030,
+          "title": "S",
+          "price": "199.00",
+          "compare_at_price": null,
+          "available": true
+        },
+        {
+          "id": 5031,
+          "title": "M",
+          "price": "199.00",
+          "compare_at_price": null,
+          "available": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/floral-maxi-dress.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "title": "Red Party Dress",
+      "handle": "red-party-dress",
+      "body_html": "<p>Sold-out red party dress.</p>",
+      "vendor": "Breeze",
+      "product_type": "Dresses",
+      "tags": [
+        "party",
+        "women"
+      ],
+      "variants": [
+        {
+          "id": 5040,
+          "title": "S",
+          "price": "299.00",
+          "compare_at_price": null,
+          "available": false
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/red-party-dress.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "title": "CloudRun Running Shoes",
+      "handle": "cloudrun-running-shoes",
+      "body_html": "<p>Cushioned running shoes for road runs and the gym.</p>",
+      "vendor": "Stride",
+      "product_type": "Shoes",
+      "tags": [
+        "running",
+        "unisex",
+        "sport"
+      ],
+      "variants": [
+        {
+          "id": 5050,
+          "title": "40",
+          "price": "459.00",
+          "compare_at_price": "549.00",
+          "available": true
+        },
+        {
+          "id": 5051,
+          "title": "42",
+          "price": "459.00",
+          "compare_at_price": "549.00",
+          "available": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/cloudrun-running-shoes.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "40",
+            "42"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "title": "Everyday White Sneakers",
+      "handle": "everyday-white-sneakers",
+      "body_html": "<p>Clean white leather sneakers that go with everything.</p>",
+      "vendor": "Stride",
+      "product_type": "Shoes",
+      "tags": [
+        "casual",
+        "unisex"
+      ],
+      "variants": [
+        {
+          "id": 5060,
+          "title": "40",
+          "price": "289.00",
+          "compare_at_price": null,
+          "available": true
+        },
+        {
+          "id": 5061,
+          "title": "41",
+          "price": "289.00",
+          "compare_at_price": null,
+          "available": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/everyday-white-sneakers.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "40",
+            "41"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "title": "Leather Slide Sandals",
+      "handle": "leather-slide-sandals",
+      "body_html": "<p>Soft leather slides for the beach and the mall.</p>",
+      "vendor": "Stride",
+      "product_type": "Shoes",
+      "tags": [
+        "summer",
+        "women"
+      ],
+      "variants": [
+        {
+          "id": 5070,
+          "title": "38",
+          "price": "159.00",
+          "compare_at_price": null,
+          "available": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/leather-slide-sandals.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "38"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1008,
+      "title": "Oversized Cotton Tee",
+      "handle": "oversized-cotton-tee",
+      "body_html": "<p>Heavyweight cotton t-shirt with a relaxed fit.</p>",
+      "vendor": "Basics Co",
+      "product_type": "Tops",
+      "tags": [
+        "casual",
+        "unisex",
+        "cotton"
+      ],
+      "variants": [
+        {
+          "id": 5080,
+          "title": "M",
+          "price": "79.00",
+          "compare_at_price": null,
+          "available": true
+        },
+        {
+          "id": 5081,
+          "title": "L",
+          "price": "79.00",
+          "compare_at_price": null,
+          "available": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/oversized-cotton-tee.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "M",
+            "L"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "title": "Modest Abaya Kimono",
+      "handle": "modest-abaya-kimono",
+      "body_html": "<p>Lightweight open kimono abaya in crepe.</p>",
+      "vendor": "Noor Label",
+      "product_type": "Abayas",
+      "tags": [
+        "modest",
+        "women",
+        "ramadan"
+      ],
+      "variants": [
+        {
+          "id": 5090,
+          "title": "One size",
+          "price": "420.00",
+          "compare_at_price": "520.00",
+          "available": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/modest-abaya-kimono.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "One size"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1010,
+      "title": "Classic Black Abaya",
+      "handle": "classic-black-abaya",
+      "body_html": "<p>Everyday black abaya in breathable nida fabric.</p>",
+      "vendor": "Noor Label",
+      "product_type": "Abayas",
+      "tags": [
+        "modest",
+        "women"
+      ],
+      "variants": [
+        {
+          "id": 5100,
+          "title": "52",
+          "price": "350.00",
+          "compare_at_price": null,
+          "available": true
+        },
+        {
+          "id": 5101,
+          "title": "54",
+          "price": "350.00",
+          "compare_at_price": null,
+          "available": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/classic-black-abaya.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "52",
+            "54"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011,
+      "title": "Gold Hoop Earrings",
+      "handle": "gold-hoop-earrings",
+      "body_html": "<p>18k gold-plated hoops, hypoallergenic.</p>",
+      "vendor": "Lumi",
+      "product_type": "Jewellery",
+      "tags": [
+        "gift",
+        "women",
+        "gold"
+      ],
+      "variants": [
+        {
+          "id": 5110,
+          "title": "Default Title",
+          "price": "129.00",
+          "compare_at_price": null,
+          "available": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/gold-hoop-earrings.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1012,
+      "title": "Oud Rose Perfume 50ml",
+      "handle": "oud-rose-perfume-50ml",
+      "body_html": "<p>Warm oud and Taif rose eau de parfum.</p>",
+      "vendor": "Lumi",
+      "product_type": "Fragrance",
+      "tags": [
+        "gift",
+        "unisex",
+        "oud"
+      ],
+      "variants": [
+        {
+          "id": 5120,
+          "title": "Default Title",
+          "price": "310.00",
+          "compare_at_price": null,
+          "available": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/oud-rose-perfume-50ml.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1013,
+      "title": "Canvas Tote Bag",
+      "handle": "canvas-tote-bag",
+      "body_html": "<p>Sturdy canvas tote with inside pocket.</p>",
+      "vendor": "Basics Co",
+      "product_type": "Bags",
+      "tags": [
+        "casual",
+        "gift"
+      ],
+      "variants": [
+        {
+          "id": 5130,
+          "title": "Default Title",
+          "price": "95.00",
+          "compare_at_price": "120.00",
+          "available": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/canvas-tote-bag.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1014,
+      "title": "Leather Crossbody Bag",
+      "handle": "leather-crossbody-bag",
+      "body_html": "<p>Compact leather crossbody bag with adjustable strap.</p>",
+      "vendor": "Lumi",
+      "product_type": "Bags",
+      "tags": [
+        "women",
+        "leather"
+      ],
+      "variants": [
+        {
+          "id": 5140,
+          "title": "Tan",
+          "price": "399.00",
+          "compare_at_price": null,
+          "available": true
+        },
+        {
+          "id": 5141,
+          "title": "Black",
+          "price": "399.00",
+          "compare_at_price": null,
+          "available": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://whatsapp-agent-guide.vercel.app/demo-products/leather-crossbody-bag.jpg"
+        }
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Tan",
+            "Black"
+          ]
+        }
+      ]
+    }
+  ]
+}

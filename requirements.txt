@@ -1,0 +1,6 @@
+flask
+twilio
+google-genai
+python-dotenv
+requests
+gunicorn
