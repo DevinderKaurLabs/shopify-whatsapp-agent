@@ -63,6 +63,8 @@ How you work:
   with that product's details. Answer about THAT product first: price, which sizes/options
   are in stock (in_stock) and which are sold out (sold_out). Only search for alternatives if
   they ask, or if what they want is sold out.
+- If the customer says "this", "these", "it" or "they" without naming a product, they mean the
+  product from the most recent [Product page] note in the chat. Answer about that product.
 - For orders, delivery, returns or payments, say you can't check those yet and point them
   to {HUMAN_CONTACT}.
 - Write like a friendly WhatsApp message: short, no markdown headings, at most 2 emojis.
@@ -71,6 +73,9 @@ How you work:
 
 # ---------- Memory: last 10 messages per customer ----------
 memory = defaultdict(lambda: deque(maxlen=10))
+# One message at a time per customer, so quick follow-ups are answered in order
+# and the memory never gets mixed up.
+locks = defaultdict(threading.Lock)
 
 client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
@@ -213,7 +218,8 @@ def whatsapp():
         return str(MessagingResponse()), 200, {"Content-Type": "application/xml"}
 
     # Without Twilio keys: answer in the same request (fine while replies are fast).
-    reply, image = ask_agent(sender, incoming)
+    with locks[sender]:
+        reply, image = ask_agent(sender, incoming)
     reply = full_links(reply, public_url("/")[:-1])
     twiml = MessagingResponse()
     msg = twiml.message(reply[:1500])
@@ -224,17 +230,27 @@ def whatsapp():
 
 def answer_later(sender: str, our_number: str, incoming: str, base: str):
     """Runs in the background: ask the AI, then send the reply through Twilio."""
-    started = time.time()
-    reply, image = ask_agent(sender, incoming)
-    reply = full_links(reply, base)
-    media = None
-    if image and SEND_IMAGES:
-        media = [image if image.startswith("http") else base + image]
-    try:
-        twilio_client.messages.create(from_=our_number, to=sender, body=reply[:1500], media_url=media)
-        print(f"  replied in {time.time() - started:.1f}s")
-    except Exception as error:
-        print("Twilio send error:", error)
+    with locks[sender]:  # wait for this customer's previous message to finish first
+        started = time.time()
+        try:
+            reply, image = ask_agent(sender, incoming)
+        except Exception as error:
+            print("Agent error:", error)
+            reply, image = "Sorry, I'm having a little trouble right now. Please try again in a minute.", None
+        reply = full_links(reply, base)
+        try:
+            # The text goes on its own, so it always arrives even if a photo can't be loaded.
+            twilio_client.messages.create(from_=our_number, to=sender, body=reply[:1500])
+            print(f"  replied in {time.time() - started:.1f}s")
+        except Exception as error:
+            print("Twilio send error:", error)
+            return
+        if image and SEND_IMAGES:
+            try:
+                photo = image if image.startswith("http") else base + image
+                twilio_client.messages.create(from_=our_number, to=sender, media_url=[photo])
+            except Exception as error:
+                print("Twilio photo error:", error)
 
 
 @app.route("/")
